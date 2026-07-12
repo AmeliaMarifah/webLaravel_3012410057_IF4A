@@ -1,5 +1,5 @@
 @extends('master')
-@section('title', $post->title.' — KabarBurung')
+@section('title', $post->title.' — RuangKata')
 @section('body')
 
 <div class="container py-4">

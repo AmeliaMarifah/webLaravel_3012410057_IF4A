@@ -165,7 +165,7 @@
 
 <nav class="navbar navbar-expand-lg navbar-portal py-3 sticky-top">
     <div class="container">
-        <a class="brand-logo" href="{{ url('/') }}">Kabar<span>Burung</span></a>
+        <a class="brand-logo" href="{{ url('/') }}">Ruang<span>Kata</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPortal">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -194,7 +194,7 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-lg-4">
-                <div class="brand-logo mb-2" style="color:#fff;">Kabar<span>Burung</span></div>
+                <div class="brand-logo mb-2" style="color:#fff;"><span>Kata</span></div>
                 <p>Portal berita yang menyajikan informasi terkini, akurat, dan terpercaya seputar nasional, teknologi, olahraga, ekonomi, hingga gaya hidup.</p>
             </div>
             <div class="col-lg-2 col-6">
@@ -225,7 +225,7 @@
             </div>
         </div>
         <hr class="border-secondary mt-4">
-        <p class="text-center mb-0">&copy; {{ date('Y') }} KabarBurung. Dibuat untuk keperluan tugas Dasar Laravel.</p>
+        <p class="text-center mb-0">&copy; {{ date('Y') }} RuangKata. Dibuat untuk keperluan tugas Dasar Laravel.</p>
     </div>
 </footer>
 
