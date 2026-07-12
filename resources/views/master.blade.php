@@ -165,7 +165,7 @@
 
 <nav class="navbar navbar-expand-lg navbar-portal py-3 sticky-top">
     <div class="container">
-        <a class="brand-logo" href="{{ url('/') }}">Serambi<span></span></a>
+        <a class="brand-logo" href="{{ url('/') }}">SerambiBerita<span></span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPortal">
             <span class="navbar-toggler-icon"></span>
         </button>
