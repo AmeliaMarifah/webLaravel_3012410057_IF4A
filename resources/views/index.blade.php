@@ -1,5 +1,5 @@
 @extends('master')
-@section('title', 'RuangKata — Portal Berita Terkini Indonesia')
+@section('title', 'SerambiBerita — Portal Berita Terkini Indonesia')
 @section('body')
 
 <div class="container py-4">
